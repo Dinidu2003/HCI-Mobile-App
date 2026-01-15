@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">SmartExpense Pro</string>
+    
+    <!-- Navigation -->
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_currency">Currency</string>
+    <string name="nav_news">News</string>
+    
+    <!-- Expense Fragment -->
+    <string name="add_expense">Add Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="delete_expense">Delete Expense</string>
+    <string name="expense_title_hint">Title</string>
+    <string name="expense_amount_hint">Amount</string>
+    <string name="expense_category_hint">Category</string>
+    <string name="select_date">Select Date</string>
+    
+    <!-- Categories -->
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_bills">Bills</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_healthcare">Healthcare</string>
+    <string name="category_education">Education</string>
+    <string name="category_other">Other</string>
+    
+    <!-- Analytics Fragment -->
+    <string name="total_expenses">Total Expenses</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    
+    <!-- Currency Fragment -->
+    <string name="convert_currency">Convert</string>
+    <string name="select_currency">Select Currency</string>
+    <string name="converted_amount">Converted Amount</string>
+    
+    <!-- News Fragment -->
+    <string name="refresh_news">Refresh</string>
+    <string name="no_news">No news available</string>
+    
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="success">Success</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+</resources>
